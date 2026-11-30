@@ -527,6 +527,7 @@ footer p { margin: 0; }
 .prose p a,
 .prose li a,
 .prose td a,
+.prose dd a,
 .prose .note a {
   position: relative;
 }
@@ -534,6 +535,7 @@ footer p { margin: 0; }
 .prose p a::after,
 .prose li a::after,
 .prose td a::after,
+.prose dd a::after,
 .prose .note a::after {
   content: "";
   position: absolute;
