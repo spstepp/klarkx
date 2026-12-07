@@ -667,11 +667,13 @@ footer p { margin: 0; }
     color: var(--ink);
   }
 
-  .glance-table td[data-label="Game"] {
+  .glance-table td[data-label="Game"],
+  .glance-table td:first-child {
     font-weight: 700;
   }
 
-  .glance-table td[data-label="Game"]::before { display: none; }
+  .glance-table td[data-label="Game"]::before,
+  .glance-table td:first-child::before { display: none; }
 
   .glance-table td:empty { display: none; }
 
